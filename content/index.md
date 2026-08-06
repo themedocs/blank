@@ -1,9 +1,9 @@
 ---
 title: "Blank"
-description: "Welcome to the documentation for the Blank WordPress theme by WiThemes. Thank you for purchasing the theme! If you have any questions that are beyond the sco..."
+description: "Welcome to the documentation for the Blank WordPress theme. Thank you for purchasing the theme! If you have any questions that are beyond the scope of this h..."
 ---
 
-Welcome to the documentation for the **Blank** WordPress theme by WiThemes. Thank you for purchasing the theme! If you have any questions that are beyond the scope of this help file, please open a ticket at our [support desk](https://withemes.ticksy.com/).
+Welcome to the documentation for the **Blank** WordPress theme. Thank you for purchasing the theme! If you have any questions that are beyond the scope of this help file, please open a ticket at our [support desk](https://withemes.ticksy.com/).
 
 ### In this documentation
 

@@ -10,7 +10,7 @@ The About and Contact pages use a few shortcodes: `[column]`, `[progress]` and `
 Paste the following code into the **HTML/Text editor**, not the Visual editor:
 
 ```
-<img class="aligncenter size-full wp-image-454" alt="boy-102832_1920" src="http://withemes.com/blank/wp-content/uploads/2013/07/boy-102832_1920.jpg" width="200" height="200" />
+<img class="aligncenter size-full wp-image-454" alt="boy-102832_1920" src="/wp-content/uploads/2013/07/boy-102832_1920.jpg" width="200" height="200" />
 <h1>Hi.</h1>
 [dropcap]M[/dropcap]y name's [highlight style="1,2"]Cuong[/highlight]. I'm from Vietnam. I love WordPress and elegant designs.
 <h2>A little about me</h2>
@@ -58,7 +58,7 @@ Luis dolore te feugait nulla facilisi. Nam liber <strong>tempor cum</strong> sol
 <h2>And the last</h2>
 Typi non habent claritatem insitam; est usus legentis in iis qui facit eorum claritatem.
 
-[button icon="play" link="http://withemes.com/blank/contact/" target="_self" lightbox="false" style="1"]Feel free to contact me[/button]
+[button icon="play" link="/contact/" target="_self" lightbox="false" style="1"]Feel free to contact me[/button]
 ```
 
 ### 2. Contact page
@@ -73,7 +73,7 @@ Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie co
 [contact-form-7 id="6" title="Contact form 1"]
 <h2>Find me social</h2>
 [icon icon="facebook" title="My Facebook" link="#" target="_blank" tooltip="true"]
-[icon icon="twitter" title="My Twitter" link="http://twitter.com/withemes" target="_blank" tooltip="true"]
+[icon icon="twitter" title="My Twitter" link="#" target="_blank" tooltip="true"]
 [icon icon="google-plus" title="Google+" link="#" target="_blank" tooltip="true"]
 [icon icon="linkedin" title="Linked In" link="#" target="_blank" tooltip="true"]
 [icon icon="dribbble" title="Dribble" link="#" target="_blank" tooltip="true"]

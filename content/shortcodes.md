@@ -56,7 +56,7 @@ Intended to display social icons. Five parameters:
 5. **tooltip:** true or false. Enable a tooltip on this icon.
 
 ```
-[icon icon="twitter" link="http://twitter.com/withemes" target="_blank" title="My Twitter" tooltip="true"]
+[icon icon="twitter" link="http://twitter.com/yourhandle" target="_blank" title="My Twitter" tooltip="true"]
 ```
 
 ### 5. Dropcap
@@ -78,7 +78,7 @@ Five parameters:
 5. **lightbox:** true or false. If true, the button URL should be an image.
 
 ```
-[button icon="music" style="2" link="http://themeforest.net/user/withemes" target="_blank" lightbox="false"]
+[button icon="music" style="2" link="http://example.com/your-link/" target="_blank" lightbox="false"]
 ```
 
 ### 7. List
