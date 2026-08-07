@@ -29,4 +29,4 @@ We’ve used the following images, icons, fonts and other files:
 - [Images from Pixabay](https://pixabay.com/)
 - [Patterns from Subtle Patterns](https://www.toptal.com/designers/subtlepatterns/)
 
-Once again, thank you so much for purchasing this theme. If you have any questions relating to it, open a ticket at our [support desk](https://withemes.ticksy.com/) — no guarantees, but we’ll do our best to help.
+Once again, thank you so much for purchasing this theme. If you have any questions relating to it, open a ticket at our [support desk](https://heronwp.support-desk.site/) — no guarantees, but we’ll do our best to help.
