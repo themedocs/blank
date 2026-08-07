@@ -12,7 +12,7 @@ Paste the following code into the **HTML/Text editor**, not the Visual editor:
 ```
 <img class="aligncenter size-full wp-image-454" alt="boy-102832_1920" src="/wp-content/uploads/2013/07/boy-102832_1920.jpg" width="200" height="200" />
 <h1>Hi.</h1>
-[dropcap]M[/dropcap]y name's [highlight style="1,2"]Cuong[/highlight]. I'm from Vietnam. I love WordPress and elegant designs.
+[dropcap]W[/dropcap]e're [highlight style="1,2"]HeronWP[/highlight]. We love WordPress and elegant designs.
 <h2>A little about me</h2>
 Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat.
 <h2>What I do?</h2>
