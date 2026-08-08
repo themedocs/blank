@@ -4,3 +4,8 @@
 title = "Documentation"
 dir   = ""
 pages = ["installing-theme", "quick-setup", "theme-options", "post-options", "shortcodes", "about-contact-page", "portfolio", "widgets", "translation", "css-and-javascript", "credits"]
+
+[[section]]
+title = "Changelog"
+dir   = ""
+pages = ["changelog"]
