@@ -10,7 +10,6 @@ ThemeForest downloads.
 #### Version 2.3 - August 08, 2026
 
 ```
-- Blank is now maintained by HeronWP
 - compatible with WordPress 7.0 and PHP 8.5
 - fix: all PHP notices and deprecation warnings on the front end and in Theme Options
 - fix: background images sized from a broken "background-size:px px" rule in the
