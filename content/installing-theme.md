@@ -3,7 +3,7 @@ title: "Installing Theme"
 description: "Before using this theme, you have to install WordPress. To install WordPress, just follow the instructions in the WordPress documentation."
 ---
 
-Before using this theme, you have to install WordPress. To install WordPress, just follow the instructions in the [WordPress documentation](https://wordpress.org/documentation/article/how-to-install-wordpress/).
+Before using this theme, you have to install WordPress. To install WordPress, just follow the instructions in the [WordPress documentation](https://developer.wordpress.org/advanced-administration/before-install/howto-install/).
 
 There are two ways to install the Blank theme:
 
